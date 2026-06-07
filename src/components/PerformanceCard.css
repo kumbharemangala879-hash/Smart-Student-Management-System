@@ -1,0 +1,83 @@
+.performance-card {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pc-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pc-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(0, 198, 255, 0.1);
+  color: var(--primary);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid rgba(0, 198, 255, 0.2);
+  box-shadow: inset 0 0 10px rgba(0, 198, 255, 0.1);
+}
+
+.pc-title {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.pc-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.pc-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-light);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+.pc-progress-container {
+  width: 100%;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.pc-progress-bar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 1s ease-in-out;
+  box-shadow: 0 0 10px currentColor;
+}
+
+.pc-progress-bar.status-excellent,
+.pc-progress-bar.status-academic-star {
+  background-color: var(--success);
+  color: var(--success);
+}
+
+.pc-progress-bar.status-good,
+.pc-progress-bar.status-growing-performer {
+  background-color: var(--primary);
+  color: var(--primary);
+}
+
+.pc-progress-bar.status-average,
+.pc-progress-bar.status-needs-focus {
+  background-color: var(--warning);
+  color: var(--warning);
+}
+
+.pc-progress-bar.status-at-risk {
+  background-color: var(--danger);
+  color: var(--danger);
+}
